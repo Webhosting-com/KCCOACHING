@@ -1564,7 +1564,7 @@ const ONE2ONE = {
   base:34, /* per-session price of a block of 5 — used to show savings */
   plans:[
     {id:'block5', name:'Block of 5', price:170, sessions:5, unit:'for 5 sessions', per:34, inc:['5 x 1-to-1 sessions','Use at your own pace','Great way to get started']},
-    {id:'monthly', name:'Monthly plan', price:122, sessions:4, unit:'per month', per:30.5, feature:true, inc:['1 session every week (4 a month)','Lowest price per session','Steady, consistent progress','Rolling monthly — paid on ClassForKids']},
+    {id:'monthly', name:'Monthly plan', price:122, sessions:4, unit:'per month', per:30.5, feature:true, inc:['1 session every week (4 a month)','Lowest price per session','Steady, consistent progress','Rolling monthly subscription']},
     {id:'block10', name:'Block of 10', price:320, sessions:10, unit:'for 10 sessions', per:32, inc:['10 x 1-to-1 sessions','Save on the block-of-5 rate','Ideal before trials or a new season']},
   ]
 };
@@ -1845,14 +1845,14 @@ function priceCards(){
   return ONE2ONE.plans.map(p=>{
     const save=(ONE2ONE.base-p.per)*p.sessions, pct=Math.round((ONE2ONE.base-p.per)/ONE2ONE.base*100);
     const yearly=p.id==='monthly'?Math.round((ONE2ONE.base-p.per)*48):0;
-    const link=p.id==='monthly'?(ONE2ONE_CFK?CFK(ONE2ONE_CFK):CFK_HOME):'#book/enquire/one2one/'+p.sessions;
+    const link=p.id==='monthly'?WA("Hi KC Coaching! I'm interested in the 1-to-1 monthly plan (4 sessions for £122 a month). Could you tell me more before I book?"):'#book/enquire/one2one/'+p.sessions;
     return `<article class="price${p.feature?' pop':''}">${p.feature?'<span class="flag">BEST VALUE · MOST POPULAR</span>':''}
       <h3>${p.name}</h3>
       <div class="amt">${gbp2(p.price)}<small>${p.unit}</small></div>
       <div class="per"><b>${gbp2(p.per)}</b> per session</div>
       ${save>0?`<div class="save">Save ${pct}%${p.id==='monthly'?` · £${save} a month · £${yearly} a year`:` · £${save} vs 2 × blocks of 5`}</div>`:'<div class="save muted">Standard block rate</div>'}
       <ul>${p.inc.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>
-      <a href="${link}" ${p.id==='monthly'?'target="_blank" rel="noopener"':''} class="btn ${p.id==='monthly'?'btn-lime':'btn-wa'} btn-sm">${p.id==='monthly'?'Start monthly plan ↗':WA_ICON+' Get started today'}</a>
+      <a href="${link}" ${p.id==='monthly'?'target="_blank" rel="noopener"':''} class="btn ${p.id==='monthly'?'btn-lime':'btn-wa'} btn-sm">${p.id==='monthly'?WA_ICON+' Ask about the monthly plan':WA_ICON+' Get started today'}</a>
     </article>`;}).join('');
 }
 document.getElementById('priceGrid').innerHTML = priceCards();

@@ -1419,11 +1419,10 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
           <p class="eq121-h">1-to-1 booking details</p>
           <div class="field"><label for="eqPlan">Package</label><select id="eqPlan">
               <option value="">Choose a package…</option>
-              <option value="Monthly subscription — 4 sessions for £122" data-monthly>Monthly subscription — 4 sessions for £122 (book on ClassForKids)</option>
+              <option>Monthly subscription — 4 sessions for £122</option>
               <option>Block of 5 sessions — £170</option>
               <option>Block of 10 sessions — £320</option>
               <option>Single trial session / not sure yet</option></select></div>
-          <div id="eqCfk" class="eq-cfk hidden"><p><b>Great choice!</b> The monthly subscription (4 sessions for £122) is booked and paid securely on ClassForKids, where you choose your sessions.</p><a class="btn btn-lime btn-sm" id="eqCfkBtn" target="_blank" rel="noopener">Book monthly on ClassForKids →</a></div>
           <div id="eq121more">
           <div class="field"><label for="eqLevel">Playing level</label><select id="eqLevel">
               <option value="">Choose…</option>
@@ -2312,10 +2311,9 @@ function eqMsg(){ const f=enqForm, t=f.querySelector('#eqType'), v=id=>val(f,id)
     m+=`\n\n— 1-to-1 details —${v('eqPlan')?`\nPackage: ${v('eqPlan')}`:''}${v('eqLevel')?`\nLevel: ${v('eqLevel')}`:''}${d.length?`\nPreferred days: ${d.join(', ')}`:''}${tm.length?`\nPreferred times: ${tm.join(', ')}`:''}${v('eqClub')?`\nClub/position: ${v('eqClub')}`:''}${v('eqArea')?`\nArea/venue: ${v('eqArea')}`:''}${v('eqGoals')?`\nFocus: ${v('eqGoals')}`:''}\nMedical/additional needs: ${v('eqMed')||'—'}`; }
   if(v('eqMsg')) m+=`\n\n${v('eqMsg')}`;
   return m; }
-const isMonthly=()=>!!enqForm.querySelector('#eqPlan option:checked[data-monthly]');
+const isMonthly=()=>false;
 function eqToggle(){ const on=IS121(enqForm.querySelector('#eqType').value), mo=on&&isMonthly();
-  document.getElementById('eqCfk').classList.toggle('hidden',!mo); document.getElementById('eq121more').classList.toggle('hidden',mo);
-  document.getElementById('eqCfkBtn').href=ONE2ONE_CFK?CFK(ONE2ONE_CFK):CFK_HOME;
+  document.getElementById('eq121more').classList.toggle('hidden',mo);
   enqForm.querySelectorAll('.eq-hide-mo').forEach(e=>e.classList.toggle('hidden',mo)); document.getElementById('eq121').classList.toggle('hidden',!on); document.getElementById('eqAgeOpt').textContent=on?'':'(optional)'; }
 function updEqWa(){ document.getElementById('eqWa').href=WA(eqMsg()); }
 enqForm.addEventListener('input',e=>{const pg=e.target.closest('.pills'); if(pg) pg.classList.remove('bad'); e.target.classList.remove('bad');e.target.parentElement.classList.remove('bad');updEqWa();});
@@ -2323,7 +2321,6 @@ enqForm.addEventListener('change',()=>{eqToggle();updEqWa();}); eqToggle(); updE
 enqForm.addEventListener('submit',e=>{
   e.preventDefault(); const err=document.getElementById('eqErr');
   const is121=IS121(enqForm.querySelector('#eqType').value);
-  if(is121&&isMonthly()){ window.open(document.getElementById('eqCfkBtn').href,'_blank','noopener'); return; }
   let ok=checkFields(enqForm,is121?['eqName','eqPhone','eqAge','eqPlan','eqMed','eqConsent']:['eqName','eqPhone','eqConsent']);
   if(is121){ const dOk=ticks('eqDay').length>0, tOk=ticks('eqTime').length>0; document.getElementById('eqDays').classList.toggle('bad',!dOk); document.getElementById('eqTimes').classList.toggle('bad',!tOk); ok=ok&&dOk&&tOk; }
   if(!ok){ err.textContent='Please complete the highlighted fields.'; err.classList.add('show'); return; }

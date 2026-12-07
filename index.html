@@ -826,6 +826,7 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
 @media(max-width:900px){.fr-hero-in,.fr-split,.fr-form-sec{grid-template-columns:1fr}.fr-hero-flyer{justify-self:start;max-width:320px;transform:none}.fr-fit-list,.fr-steps{grid-template-columns:1fr 1fr}.fr-stats{grid-template-columns:repeat(3,1fr)}.fr-progs{grid-template-columns:repeat(2,1fr)}.fr-photo{min-height:260px}}
 @media(max-width:600px){.fr-fit-list,.fr-steps,.fr-support{grid-template-columns:1fr}.fr-pop-card{grid-template-columns:1fr}.fr-pop-img{min-height:170px}.fr-pop-body{padding:22px}.fr-pop-body h2{font-size:1.6rem}.fr-fit{padding:24px}}
 .fr-pop .eyebrow,.fr-fit .eyebrow{color:#F9C069}
+.ct.policy{max-height:80vh;overflow-y:auto}.ct.policy h4{margin:18px 0 6px;font-size:1rem}.ct.policy p{margin:0 0 10px}.policy-link{display:inline-block;margin-top:10px;font-weight:800;color:inherit;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -1187,7 +1188,8 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
       </article>
       <article class="info-card">
         <div class="ico">📅</div><h3>Booking &amp; cancellations</h3>
-        <ul><li>Weekly sessions are booked and paid on ClassForKids — most start with a free trial</li><li>Can't make it? Let us know at least 24 hours before</li><li>Arrive 5 minutes early for registration</li></ul>
+        <ul><li>Weekly sessions are booked and paid on ClassForKids — most start with a free trial</li><li>Can't make it? Give at least 24 hours’ notice — late cancellations and no-shows are charged</li><li>Subscriptions: 14 days’ notice before the next payment to cancel</li><li>Arrive 5 minutes early for registration</li></ul>
+        <a href="#" class="policy-link" data-cancel>Read our cancellation policy →</a>
       </article>
       <article class="info-card">
         <div class="ico">🛡️</div><h3>Safeguarding</h3>
@@ -1459,7 +1461,7 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
           </div>
         </div>
         <div class="eq-hide-mo field"><label for="eqMsg">How can we help?</label><textarea id="eqMsg" placeholder="Goals, preferred days and times, medical or additional needs…"></textarea></div>
-        <label class="eq-hide-mo check"><input type="checkbox" id="eqConsent"> I agree to KC Coaching contacting me about this enquiry, as set out in the <a href="#" data-privacy>privacy notice</a>.</label>
+        <label class="eq-hide-mo check"><input type="checkbox" id="eqConsent"> I agree to KC Coaching contacting me about this enquiry, as set out in the <a href="#" data-privacy>privacy notice</a>, and have read the <a href="#" data-cancel>cancellation policy</a>.</label>
         <p class="err" id="eqErr">Please complete the highlighted fields.</p>
         <div class="eq-hide-mo form-actions"><button type="submit" class="btn btn-wa"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 01-2.4-1.5 9 9 0 01-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 00-.8.4 3.4 3.4 0 00-1 2.5 6 6 0 001.2 3.1 13.4 13.4 0 005.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 002-1.4 2.5 2.5 0 00.2-1.4c0-.1-.3-.2-.6-.4zM12 21.8a9.9 9.9 0 01-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1112 21.8zM12 0a12 12 0 00-10.3 18L0 24l6.2-1.6A12 12 0 1012 0z"/></svg> Send enquiry on WhatsApp</button><a id="eqWa" hidden></a></div>
       </form>
@@ -1482,6 +1484,7 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
       <a href="#blog">Blog</a>
       <a href="#shop">Shop</a>
       <a href="#" data-privacy>Privacy</a>
+      <a href="#" data-cancel>Cancellation Policy</a>
       <a href="https://twindigital.uk" target="_blank" rel="noopener">Site by Twin Digital</a>
     </div>
   </div>
@@ -1491,6 +1494,28 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
 <a href="https://wa.me/447476997864?text=Hi%20KC%20Coaching!" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp KC Coaching"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 01-2.4-1.5 9 9 0 01-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 00-.8.4 3.4 3.4 0 00-1 2.5 6 6 0 001.2 3.1 13.4 13.4 0 005.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 002-1.4 2.5 2.5 0 00.2-1.4c0-.1-.3-.2-.6-.4zM12 21.8a9.9 9.9 0 01-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1112 21.8zM12 0a12 12 0 00-10.3 18L0 24l6.2-1.6A12 12 0 1012 0z"/></svg></a>
 
 <!-- Privacy notice (DRAFT - KC Coaching to review) -->
+<div class="modal" id="cancelPolicy" role="dialog" aria-modal="true" aria-labelledby="cpTitle">
+  <div class="modal-box single">
+    <div class="ct policy">
+      <button class="close-x" data-close aria-label="Close">×</button>
+      <h3 id="cpTitle">Cancellation &amp; rescheduling policy</h3>
+      <div class="role">KC Coaching Development Ltd</div>
+      <p>This policy applies to KC Coaching sessions and recurring subscriptions, including one-to-one coaching and group classes. Please contact us as soon as possible if you need to cancel or change a booking.</p>
+      <h4>1. Cancelling a session</h4>
+      <p>Please give at least 24 hours’ notice before the scheduled start time if you need to cancel a session. Send your request through the booking platform or contact us using the details below.</p>
+      <p>Payments are non-refundable when a participant cancels or does not attend. If less than 24 hours’ notice is given, or the participant does not attend, the session will be charged and counted as used.</p>
+      <h4>2. Requests to reschedule</h4>
+      <p>Please give at least 24 hours’ notice to request a change to a session. We will consider the request, but any replacement date or time must be agreed by KC Coaching and depends on coach and venue availability. A rescheduled session is not guaranteed.</p>
+      <h4>3. Cancelling a subscription</h4>
+      <p>To cancel a recurring KC Coaching subscription, including a one-to-one or group-class subscription, please give at least 14 days’ notice before the next payment date to stop the next renewal. If you give less than 14 days’ notice, the next payment may still be due and the subscription will remain active for the period covered by that payment. No further renewal payments will be taken after the cancellation takes effect. This does not affect any statutory cancellation rights.</p>
+      <h4>4. Cancellations by KC Coaching</h4>
+      <p>We may postpone or cancel a session if weather, pitch or venue conditions, safety concerns, or another circumstance outside our reasonable control prevents safe delivery. We will tell you as soon as reasonably possible. Our first option will be to reschedule the session, and the payment will transfer to the replacement session. We will arrange it within a reasonable time and without significant inconvenience, subject to coach and venue availability. We cannot guarantee a particular date or time.</p>
+      <p>The no-refund rule for participant cancellations and no-shows is separate from a cancellation by KC Coaching. Nothing in this policy removes your statutory rights.</p>
+      <h4>5. Contact us</h4>
+      <p>To cancel or request a change, contact KC Coaching through your booking platform, email <a href="mailto:kccoaching@outlook.com">kccoaching@outlook.com</a>, or call <a href="tel:+447476997864">07476 997864</a>. Please include the participant’s name, session date and booking details.</p>
+    </div>
+  </div>
+</div>
 <div class="modal" id="privacy" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
   <div class="modal-box single">
     <div class="ct">
@@ -2559,11 +2584,13 @@ function renderServicePage(k){
 
 /* ===== MODALS (privacy) ===== */
 const pv=document.getElementById('privacy');
+const cp=document.getElementById('cancelPolicy');
 document.addEventListener('click',e=>{
   if(e.target.closest('[data-privacy]')){e.preventDefault();pv.classList.add('open');pv.querySelector('[data-close]').focus();}
-  if(e.target.closest('[data-close]')||e.target===pv) pv.classList.remove('open');
+  if(e.target.closest('[data-cancel]')){e.preventDefault();cp.classList.add('open');cp.querySelector('[data-close]').focus();}
+  if(e.target.closest('[data-close]')||e.target===pv||e.target===cp){pv.classList.remove('open');cp.classList.remove('open');}
 });
-document.addEventListener('keydown',e=>{if(e.key==='Escape')pv.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){pv.classList.remove('open');cp.classList.remove('open');}});
 
 /* ===== MOBILE BOOK BAR: hide over hero + footer ===== */
 const mbk=document.getElementById('mobileBook');

@@ -807,6 +807,25 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
 .eq-cfk{background:#000;color:#fff;border-radius:14px;padding:16px;margin-bottom:16px}.eq-cfk p{margin:0 0 12px;font-size:.92rem}.eq-hide-mo.hidden,#eq121more.hidden,.eq-cfk.hidden{display:none!important}
 .fr-grid{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:36px;align-items:center}.fr-grid img{width:100%;border-radius:16px;display:block;box-shadow:0 20px 50px rgba(0,0,0,.25)}.fr-contact{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:8px}.fr-contact b{display:inline-block;min-width:130px}@media(max-width:800px){.fr-grid{grid-template-columns:1fr}}
 .svc.svc-wide{grid-column:1/-1!important;flex-direction:row}.svc-wide .img{flex:0 0 46%;min-height:320px;aspect-ratio:auto;height:auto}.svc-wide .body{justify-content:center}@media(max-width:800px){.svc.svc-wide{flex-direction:column}.svc-wide .img{flex:none;min-height:220px}}
+.fr-hero{position:relative;background:#000;color:#fff;padding:56px 0 70px;overflow:hidden}.fr-hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.28}.fr-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 30%,rgba(0,0,0,.4))}
+.fr-hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}.fr-hero h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:.95;margin:10px 0 14px}.fr-hero h1 em{font-style:normal;color:#F9C069}
+.fr-hero-flyer{width:100%;max-width:400px;justify-self:end;border-radius:18px;box-shadow:0 30px 80px rgba(249,192,105,.25);transform:rotate(2deg)}
+.btn-ghost.light{color:#fff;border-color:rgba(255,255,255,.5)}.fr-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.fr-badges span{border:1px solid rgba(249,192,105,.6);color:#F9C069;border-radius:999px;padding:6px 12px;font-size:.78rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+.fr-fit{background:#000;color:#fff;border-radius:24px;padding:36px}.fr-fit h2{color:#fff}.fr-fit-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}.fr-fit-list div{background:#141414;border-radius:16px;padding:20px;border:1px solid rgba(255,255,255,.08)}.fr-fit-list b{color:#F9C069;font-size:1.6rem;font-family:Anton,sans-serif}.fr-fit-list p{margin:8px 0 0;font-weight:600}.fr-fit-foot{margin:20px 0 0;color:#F9C069;font-weight:700}
+.fr-split{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:stretch}.fr-photo{border-radius:20px;background-size:cover;background-position:center;min-height:380px}
+.fr-support{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.fr-support div{border:2px solid var(--line);border-radius:16px;padding:16px;background:#fff}.fr-support h3{font-size:1.05rem;margin:0 0 6px}.fr-support p{margin:0;font-size:.9rem;color:#555}
+.fr-stats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:18px}.fr-stats div{background:#000;color:#fff;border-radius:16px;padding:20px 12px;text-align:center}.fr-stats b{display:block;font-family:Anton,sans-serif;font-size:2.2rem;color:#F9C069;line-height:1}.fr-stats span{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.fr-progs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}.fr-progs a{aspect-ratio:4/3;border-radius:14px;background-size:cover;background-position:center 30%;position:relative;overflow:hidden;text-decoration:none}.fr-progs a:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,rgba(0,0,0,.85))}.fr-progs span{position:absolute;left:12px;bottom:10px;z-index:1;color:#fff;font-weight:800;font-size:.95rem}.fr-progs a:hover span{color:#F9C069}
+.fr-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.fr-steps div{border:2px solid var(--line);border-radius:16px;padding:20px;background:#fff}.fr-steps b{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#F9C069;color:#000;font-weight:900}.fr-steps h3{margin:12px 0 6px;font-size:1.1rem}.fr-steps p{margin:0;color:#555;font-size:.9rem}
+.fr-form-sec{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start}.fr-contact{list-style:none;padding:0;margin:18px 0;display:grid;gap:8px}.fr-contact b{display:inline-block;min-width:130px}
+.fr-pop{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.7);display:grid;place-items:center;padding:20px;opacity:0;transition:opacity .3s}.fr-pop.show{opacity:1}
+.fr-pop-card{position:relative;background:#0d0d0d;color:#fff;border:2px solid #F9C069;border-radius:22px;overflow:hidden;max-width:760px;width:100%;display:grid;grid-template-columns:1fr 1.1fr;transform:translateY(20px);transition:transform .3s}.fr-pop.show .fr-pop-card{transform:none}
+.fr-pop-img{background-size:cover;background-position:center;min-height:300px;position:relative}.fr-pop-img span{position:absolute;top:14px;left:14px;background:#F9C069;color:#000;font-weight:900;font-size:.72rem;letter-spacing:.06em;padding:6px 10px;border-radius:999px}
+.fr-pop-body{padding:30px 28px}.fr-pop-body h2{color:#fff;font-size:2rem;line-height:1;margin:8px 0 12px}.fr-pop-body p{color:#cfcfcf;font-size:.95rem}.fr-pop-body .ctas{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
+.fr-pop-x{position:absolute;top:10px;right:12px;z-index:2;background:rgba(0,0,0,.6);color:#fff;border:0;width:36px;height:36px;border-radius:50%;font-size:1.5rem;line-height:1;cursor:pointer}.fr-pop-no{background:none;border:0;color:#9a9a9a;margin-top:14px;cursor:pointer;text-decoration:underline;font:inherit;font-size:.85rem;padding:0}
+@media(max-width:900px){.fr-hero-in,.fr-split,.fr-form-sec{grid-template-columns:1fr}.fr-hero-flyer{justify-self:start;max-width:320px;transform:none}.fr-fit-list,.fr-steps{grid-template-columns:1fr 1fr}.fr-stats{grid-template-columns:repeat(3,1fr)}.fr-progs{grid-template-columns:repeat(2,1fr)}.fr-photo{min-height:260px}}
+@media(max-width:600px){.fr-fit-list,.fr-steps,.fr-support{grid-template-columns:1fr}.fr-pop-card{grid-template-columns:1fr}.fr-pop-img{min-height:170px}.fr-pop-body{padding:22px}.fr-pop-body h2{font-size:1.6rem}.fr-fit{padding:24px}}
+.fr-pop .eyebrow,.fr-fit .eyebrow{color:#F9C069}
 </style>
 </head>
 <body>
@@ -1457,6 +1476,7 @@ body.shopping #service-view,body.blogging #service-view,body.booking #service-vi
       <a href="#services" data-home>Services</a>
       <a href="#service/jpl">JPL</a>
       <a href="#service/grassroots">Grassroots</a>
+      <a href="#service/franchise">Franchise</a>
       <a href="#book">Book</a>
       <a href="https://wa.me/447476997864" target="_blank" rel="noopener">WhatsApp</a>
       <a href="#blog">Blog</a>
@@ -1822,6 +1842,113 @@ document.getElementById('svcGrid').innerHTML = SVC_ORDER.map(k=>{const v=SVC[k],
         ${v.cta==='wa'?'':`<a class="wa-mini" href="${WA('Hi KC Coaching, I have a question about '+v.name)}" target="_blank" rel="noopener" aria-label="Ask about ${esc(v.name)} on WhatsApp">${WA_ICON}</a>`}</div>
     </div>
   </article>`}).join('');
+
+/* ================= FRANCHISE PAGE ================= */
+function renderFranchise(){
+  const v=SVC.franchise, I=f=>LOCAL_IMG[f], wa=WA(v.waMsg);
+  const progs=['toddler','group','girls','elite','one2one','gk','sc','jpl','grassroots','camp','afterschool','party'];
+  document.getElementById('svcPage').innerHTML=`
+  <section class="fr-hero on-dark">
+    <div class="fr-hero-bg" style="background-image:url('${I('kc_gr.jpg')}')"></div>
+    <div class="wrap fr-hero-in">
+      <div>
+        <button class="back light" data-gohome>← Back to site</button>
+        <span class="eyebrow" style="margin-top:18px">Franchise opportunities · available throughout the UK</span>
+        <h1>Turn your passion for football into a <em>business</em></h1>
+        <p class="sp-strap">Own your area. Build your team. Grow with KC Coaching.</p>
+        <p class="sp-intro">Bring KC Coaching’s player-development programmes to your local community, build your team and help create more opportunities for talented young players.</p>
+        <div class="ctas"><a class="btn btn-wa" href="${wa}" target="_blank" rel="noopener">${WA_ICON} Request the information pack</a><a class="btn btn-ghost light" href="tel:+447476997864">Call 07476 997864</a></div>
+        <div class="fr-badges"><span>FA accredited</span><span>JPL registered</span><span>UK-wide territories</span></div>
+      </div>
+      <img class="fr-hero-flyer" src="${I('kc_franchise.jpg')}" alt="KC Coaching franchise opportunities flyer">
+    </div>
+  </section>
+  <div class="wrap sp-body">
+    <section class="sp-sec fr-fit">
+      <div><span class="eyebrow">Is this you?</span><h2>Do you want to…</h2></div>
+      <div class="fr-fit-list">
+        <div><b>01</b><p>Turn your passion for football into a business of your own?</p></div>
+        <div><b>02</b><p>Build and lead your own team of coaches in your area?</p></div>
+        <div><b>03</b><p>Create more opportunities for talented young players in your community?</p></div>
+      </div>
+      <p class="fr-fit-foot">If you answered yes, a KC Coaching franchise could be the perfect fit for you.</p>
+    </section>
+
+    <section class="sp-sec fr-split">
+      <div class="fr-photo" style="background-image:url('${I('kc_elite2.jpg')}')"></div>
+      <div><span class="eyebrow">What you get</span><h2>You’re in business for yourself, not by yourself</h2>
+        <p>As a franchise owner you’ll receive launch guidance, coaching resources and ongoing support from our team, backed by a brand that is FA accredited and registered with the JPL.</p>
+        <div class="fr-support">
+          <div><h3>Launch guidance</h3><p>Step-by-step help to get your KC Coaching business up and running in your area.</p></div>
+          <div><h3>Coaching resources</h3><p>KC Coaching’s proven player-development programmes, ready to deliver.</p></div>
+          <div><h3>Ongoing support</h3><p>Our team is on hand as you grow, build your coaching team and expand.</p></div>
+          <div><h3>A trusted brand</h3><p>FA accredited, JPL registered and trusted by players, parents and schools.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sp-sec"><span class="eyebrow">The KC Coaching brand</span><h2>Built on results in Gloucestershire</h2>
+      <div class="fr-stats">
+        <div><b>200+</b><span>Players</span></div><div><b>14</b><span>Coaches</span></div><div><b>5★</b><span>Google reviews</span></div><div><b>4</b><span>JPL teams</span></div><div><b>FA</b><span>Accredited</span></div><div><b>JPL</b><span>Registered</span></div>
+      </div></section>
+
+    <section class="sp-sec"><span class="eyebrow">What you’ll bring to your community</span><h2>Programmes for every young player</h2>
+      <p class="sp-note">Run the same programmes that have made KC Coaching a trusted name locally — from toddlers to teams.</p>
+      <div class="fr-progs">${progs.map(p=>`<a href="#service/${p}" style="background-image:url('${svcImg(p)}')"><span>${esc(SVC[p].name)}</span></a>`).join('')}</div></section>
+
+    <section class="sp-sec"><span class="eyebrow">Next steps</span><h2>How to get started</h2>
+      <div class="fr-steps">
+        <div><b>1</b><h3>Message us</h3><p>Get in touch on WhatsApp, by phone or email.</p></div>
+        <div><b>2</b><h3>Get the info pack</h3><p>We’ll send you the franchise information pack.</p></div>
+        <div><b>3</b><h3>Choose your territory</h3><p>Discuss the territories available near you.</p></div>
+        <div><b>4</b><h3>Launch &amp; grow</h3><p>Start with our launch guidance and ongoing support.</p></div>
+      </div></section>
+
+    <section class="sp-sec fr-form-sec" id="frForm">
+      <div><span class="eyebrow">Request information</span><h2>Let’s connect</h2>
+        <p>Tell us a little about yourself and the area you’re interested in, and we’ll send the franchise information pack over WhatsApp.</p>
+        <ul class="fr-contact"><li><b>Call / WhatsApp</b> <a href="tel:+447476997864">07476 997864</a></li><li><b>Email</b> <a href="mailto:kccoaching@outlook.com">kccoaching@outlook.com</a></li><li><b>Web</b> kccoaching.online</li></ul>
+      </div>
+      <form class="form-card fr-form" id="franForm" novalidate>
+        <div class="row2"><div class="field"><label for="frName">Full name</label><input id="frName" autocomplete="name"></div>
+        <div class="field"><label for="frPhone">Phone</label><input id="frPhone" type="tel" autocomplete="tel"></div></div>
+        <div class="field"><label for="frEmail">Email <span class="opt">(optional)</span></label><input id="frEmail" type="email" autocomplete="email"></div>
+        <div class="field"><label for="frArea">Preferred territory / area</label><input id="frArea" placeholder="e.g. Bristol, Swindon, Worcester"></div>
+        <div class="field"><label for="frAbout">Tell us about yourself <span class="opt">(optional)</span></label><textarea id="frAbout" placeholder="Your football / coaching background and why you’re interested"></textarea></div>
+        <p class="form-err" id="frErr"></p>
+        <div class="form-actions"><button type="submit" class="btn btn-wa">${WA_ICON} Request the information pack</button></div>
+      </form>
+    </section>
+
+    <section class="sp-sec cta-band on-dark fr-final"><div><h2>Own your area. Build your team.</h2><p>Grow with KC Coaching — franchise opportunities available throughout the UK.</p></div><div class="ctas"><a class="btn btn-wa btn-sm" href="${wa}" target="_blank" rel="noopener">${WA_ICON} Contact us</a></div></section>
+  </div>`;
+  const f=document.getElementById('franForm');
+  f.addEventListener('input',e=>e.target.classList.remove('bad'));
+  f.addEventListener('submit',e=>{ e.preventDefault(); const err=document.getElementById('frErr');
+    if(!checkFields(f,['frName','frPhone','frArea'])){ err.textContent='Please complete the highlighted fields.'; err.classList.add('show'); return; }
+    err.classList.remove('show'); const g=id=>val(f,id);
+    const m=`Hi KC Coaching! I'm interested in a KC Coaching franchise — please send me the franchise information pack.\n\nName: ${g('frName')}\nPhone: ${g('frPhone')}${g('frEmail')?`\nEmail: ${g('frEmail')}`:''}\nPreferred territory: ${g('frArea')}${g('frAbout')?`\n\nAbout me: ${g('frAbout')}`:''}`;
+    window.open(WA(m),'_blank','noopener'); });
+  document.querySelectorAll('#svcPage [data-gohome]').forEach(b=>b.onclick=()=>{location.hash='top'});
+}
+
+/* ================= FRANCHISE POP-UP ================= */
+(function(){
+  let seen=false; try{ seen=sessionStorage.getItem('kcFranPop')==='1'; }catch(e){}
+  if(seen) return;
+  const pop=document.createElement('div'); pop.className='fr-pop'; pop.setAttribute('role','dialog'); pop.setAttribute('aria-modal','true'); pop.setAttribute('aria-label','Franchise opportunities');
+  pop.innerHTML=`<div class="fr-pop-card"><button class="fr-pop-x" aria-label="Close">×</button>
+    <div class="fr-pop-img" style="background-image:url('${LOCAL_IMG['kc_jpl.jpg']}')"><span>NEW · UK WIDE</span></div>
+    <div class="fr-pop-body"><span class="eyebrow">Franchise opportunities</span><h2>Turn your passion for football into a business</h2>
+      <p>Bring KC Coaching to your community. Launch guidance, coaching resources and ongoing support — FA accredited &amp; JPL registered.</p>
+      <div class="ctas"><a class="btn btn-lime btn-sm" href="#service/franchise" data-popgo>Find out more</a><a class="btn btn-wa btn-sm" href="${WA(SVC.franchise.waMsg)}" target="_blank" rel="noopener">${WA_ICON} Message us</a></div>
+      <button class="fr-pop-no">No thanks</button></div></div>`;
+  const close=()=>{ pop.classList.remove('show'); setTimeout(()=>pop.remove(),300); try{sessionStorage.setItem('kcFranPop','1');}catch(e){} document.removeEventListener('keydown',esc_); };
+  const esc_=e=>{ if(e.key==='Escape') close(); };
+  pop.addEventListener('click',e=>{ if(e.target===pop||e.target.closest('.fr-pop-x,.fr-pop-no,[data-popgo]')||e.target.closest('.btn-wa')) close(); });
+  setTimeout(()=>{ if(location.hash.startsWith('#service/franchise')) { try{sessionStorage.setItem('kcFranPop','1');}catch(e){} return; }
+    document.body.appendChild(pop); requestAnimationFrame(()=>pop.classList.add('show')); document.addEventListener('keydown',esc_); pop.querySelector('.fr-pop-x').focus({preventScroll:true}); },2500);
+})();
 
 /* ================= TIMETABLE ================= */
 let currentTTFilter='all';
@@ -2380,6 +2507,7 @@ function trialMsg(){ const f=document.getElementById('trialForm'); if(!f) return
 function updTrialWa(){ const a=document.getElementById('tWa'); if(a) a.href=WA(trialMsg()); }
 
 function renderServicePage(k){
+  if(k==='franchise'){ renderFranchise(); return; }
   const v=SVC[k], im=svcImg(k,1600,900), others=SVC_ORDER.filter(x=>x!==k).slice(0,4);
   const sessions=v.prog?SESSIONS.filter(s=>s.prog===v.prog).sort((a,b)=>((a.day+6)%7)-((b.day+6)%7)||a.start.localeCompare(b.start)):[];
   newsFilter='all';
@@ -2393,7 +2521,6 @@ function renderServicePage(k){
   <div class="wrap sp-body">
     <section class="sp-sec"><span class="eyebrow">${v.expectLabel||'What players can expect'}</span>
       <div class="expect-grid">${v.expect.map(x=>`<div class="exp"><span class="tick">✓</span><span>${esc(x)}</span></div>`).join('')}</div></section>`;
-  if(k==='franchise') h+=`<section class="sp-sec fr-sec"><div class="fr-grid"><img src="${LOCAL_IMG['kc_franchise.jpg']}" alt="KC Coaching franchise opportunities flyer" loading="lazy"><div><span class="eyebrow">Get the information pack</span><h2>Build your legacy</h2><p>Own your area. Build your team. Create more opportunities for young players.</p><p>Message us to request the franchise information pack and discuss the territories available near you.</p><ul class="fr-contact"><li><b>Call / WhatsApp</b> <a href="tel:+447476997864">07476 997864</a></li><li><b>Email</b> <a href="mailto:kccoaching@outlook.com">kccoaching@outlook.com</a></li><li><b>Web</b> kccoaching.online</li></ul><a class="btn btn-wa" href="${WA(v.waMsg)}" target="_blank" rel="noopener">${WA_ICON} Contact us on WhatsApp</a></div></div></section>`;
   if(v.video) h+=`<section class="sp-sec"><span class="eyebrow">Watch</span><h2>Inside a 1-to-1 session</h2><div class="sp-vid"><video src="${v.video}" poster="${v.video.replace('.mp4','.jpg')}" controls muted playsinline preload="none"></video></div></section>`;
   if(v.gallery) h+=`<section class="sp-sec"><span class="eyebrow">Gallery</span><h2>${v.galTitle||'Highlights'}</h2><div class="sp-gal">${v.gallery.map(f=>`<div style="background-image:url('${LOCAL_IMG[f]}')"></div>`).join('')}</div></section>`;
   if(sessions.length) h+=`<section class="sp-sec"><span class="eyebrow">Times &amp; venues</span><h2>Book a session</h2>
